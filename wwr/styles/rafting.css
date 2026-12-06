@@ -8,6 +8,7 @@
     --yellow: #e6f705;
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
+    --home-h1: "Dancing Script", cursive;
 }
 
 * {
@@ -105,14 +106,15 @@ article {
 
 .home-hero h1 {
     position: absolute;
-    top: 400px;
+    top: 360px;
     left: 0;
     right: 0;
     padding: 16px;
     margin: 0;
     text-align: center;
-    color: var(--primary-color);
-    font-family: var(--heading-font);
+    font-family: var(--home-h1);
+    font-size: 4rem;
+
 }
 
 /* Small profile/action image inside the article */
@@ -369,15 +371,12 @@ button:focus-visible {
     background-color: var(--light-bg);
 }
 
-.index-section {
-    border: none;
+.home-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     align-items: center;
-    position: relative;
-    margin-top: 5px;
-    width: 840px;
-    margin: 0 auto 1rem;
+    gap: 2rem;
+    margin: 2rem auto;
 }
 
 .employee h2 {
@@ -391,7 +390,7 @@ button:focus-visible {
 }
 
 .employee figure,
-.index-section figure {
+.home-grid figure {
     justify-self: center;
     margin-top: 10px;
     margin-bottom: 10px;
@@ -404,9 +403,21 @@ button:focus-visible {
     max-height: 150px;
 }
 
+.newsletter-split {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    align-items: center;
+    border-radius: 8px;
+    background-color: var(--light-bg);
+}
+
+.newsletter-info {
+    margin: 5px;
+    padding: 10px;
+}
+
 .newsletter {
-    width: 100%;
-    max-width: 600px;
     margin: 2rem auto;
     padding: 1.5rem;
     border-radius: 8px;
@@ -419,12 +430,28 @@ button:focus-visible {
     gap: 0.75rem;
 }
 
-.newsletter-item input,
-.buttondiv button {
+.newsletter-item input {
     padding: 0.6rem;
+    width: 100%;
+    max-width: 240px;
+    /* border: 1px solid var(--black); */
+    border-radius: 5px;
+}
+
+.buttondiv button {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
 .invite h1,
+.home-cta,
 .invite h2 {
     text-align: center;
     padding: 1rem;
@@ -439,16 +466,16 @@ button:focus-visible {
     display: inline-block;
 }
 
-.index-section img {
-    width: 150px;
-    height: 150px;
-    max-height: 250px;
-    max-width: 200px;
-    border: 5px solid var(--accent1-color);
+.home-grid img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+
 }
 
-.index-section figcaption {
+.home-grid figcaption {
     padding-top: 5px;
+    font-size: 20px;
 }
 
 .trips-grid {
