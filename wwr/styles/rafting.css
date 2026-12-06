@@ -5,6 +5,7 @@
     --green: #237f1e;
     --white: #ffffff;
     --black: #000000;
+    --yellow: #e6f705;
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
@@ -73,13 +74,15 @@ article {
 
 }
 
-.hero {
+.hero,
+.home-hero {
     position: relative;
     width: 100%;
 }
 
 /* hero image */
-.hero img {
+.hero img,
+.home-hero img {
     display: block;
     width: 100%;
     height: auto;
@@ -97,6 +100,18 @@ article {
     opacity: 0.7;
     background-color: var(--accent1-color);
     color: var(--white);
+    font-family: var(--heading-font);
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 400px;
+    left: 0;
+    right: 0;
+    padding: 16px;
+    margin: 0;
+    text-align: center;
+    color: var(--primary-color);
     font-family: var(--heading-font);
 }
 
@@ -338,6 +353,10 @@ button:focus-visible {
     background-color: var(--green);
 }
 
+.cta-btn:hover {
+    background-color: var(--accent1-color);
+}
+
 .employee {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -350,6 +369,17 @@ button:focus-visible {
     background-color: var(--light-bg);
 }
 
+.index-section {
+    border: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    position: relative;
+    margin-top: 5px;
+    width: 840px;
+    margin: 0 auto 1rem;
+}
+
 .employee h2 {
     color: var(--black);
     grid-column: 1/4;
@@ -360,7 +390,8 @@ button:focus-visible {
     background-color: var(--light-bg);
 }
 
-.employee figure {
+.employee figure,
+.index-section figure {
     justify-self: center;
     margin-top: 10px;
     margin-bottom: 10px;
@@ -371,6 +402,112 @@ button:focus-visible {
     width: 200px;
     height: auto;
     max-height: 150px;
+}
+
+.newsletter {
+    width: 100%;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.newsletter-item {
+    display: flex;
+    margin: 5px;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.newsletter-item input,
+.buttondiv button {
+    padding: 0.6rem;
+}
+
+.invite h1,
+.invite h2 {
+    text-align: center;
+    padding: 1rem;
+
+}
+
+.cta-btn {
+    text-decoration: none;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+}
+
+.index-section img {
+    width: 150px;
+    height: 150px;
+    max-height: 250px;
+    max-width: 200px;
+    border: 5px solid var(--accent1-color);
+}
+
+.index-section figcaption {
+    padding-top: 5px;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 1rem auto;
+}
+
+.trips-table {
+    width: 100%;
+    max-width: 840px;
+    margin: 2rem auto;
+    border-collapse: collapse;
+}
+
+.trips-card {
+    position: relative;
+    border: 2px solid var(--light-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: var(--white);
+    padding: 0 1rem 1rem;
+}
+
+.trips-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.trips-card h3,
+.trips-card p {
+    padding: 0 1rem;
+    color: var(--black);
+}
+
+.trips-table caption {
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 0.75rem;
+}
+
+th,
+td {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--light-bg);
+    text-align: left;
+}
+
+thead th {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.trips-table th,
+.trips-table td:hover {
+    background-color: var(--accent1-color);
+    color: var(--white);
 }
 
 footer nav img {
