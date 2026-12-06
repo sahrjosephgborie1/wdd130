@@ -479,7 +479,7 @@ button:focus-visible {
 
 }
 
-.home-grid figcaption {
+.home-grid article {
     padding-top: 5px;
     font-size: 20px;
 }
